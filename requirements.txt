@@ -1,0 +1,4 @@
+sqlalchemy>=2.0
+pymysql>=1.1
+loguru>=0.7
+openai>=1.40.0
